@@ -29,11 +29,13 @@ jobs:
       - name: Run full risk pipeline
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python src/ingest.py
           python src/models.py
           python src/charts.py
           python src/report_gen.py
+          python src/ai_analyst.py 
 
       - name: Commit and push fresh outputs
         run: |
