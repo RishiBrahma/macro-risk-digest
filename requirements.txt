@@ -1,0 +1,12 @@
+pandas
+numpy
+yfinance
+fredapi
+python-dotenv
+pyarrow
+arch
+hmmlearn
+scikit-learn
+scipy
+matplotlib
+seaborn

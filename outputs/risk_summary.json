@@ -1,0 +1,96 @@
+{
+  "as_of_date": "2026-11-27",
+  "volatility": {
+    "NIFTY50": {
+      "garch_5d_forecast_vol_pct": 14.8,
+      "realized_20d_vol_pct": 17.06,
+      "vol_spread_pct": -2.26
+    },
+    "SP500": {
+      "garch_5d_forecast_vol_pct": 25.79,
+      "realized_20d_vol_pct": 31.95,
+      "vol_spread_pct": -6.16
+    },
+    "INDIA_VIX": {
+      "latest": 16.55,
+      "percentile_5y": 81.8
+    },
+    "US_VIX": {
+      "latest": 23.81,
+      "percentile_5y": 91.6
+    }
+  },
+  "regime": {
+    "asset": "NIFTY50",
+    "current_regime": "Stress Regime",
+    "regime_id": 2,
+    "state_probabilities_pct": {
+      "Low-Vol Risk-On": 0.2,
+      "Elevated Caution": 0.9,
+      "Stress Regime": 98.9
+    },
+    "next_day_prob_to_stress_pct": 92.1
+  },
+  "rates_and_credit": {
+    "variance_explained_pct": {
+      "Level_PC1": 88.8,
+      "Slope_PC2": 9.7,
+      "Curvature_PC3": 1.2
+    },
+    "weekly_yield_move_bps": {
+      "US_2Y": -2.0,
+      "US_5Y": -6.0,
+      "US_10Y": -7.0,
+      "US_30Y": -7.0
+    },
+    "weekly_pca_drivers_bps": {
+      "Level": -10.8,
+      "Slope": -4.5,
+      "Curvature": -1.0
+    },
+    "credit_spreads": {
+      "US_HY_OAS": {
+        "latest_pct": 3.77,
+        "weekly_change_bps": 1.0,
+        "percentile_5y": 96.5
+      },
+      "US_IG_OAS": {
+        "latest_pct": 0.99,
+        "weekly_change_bps": 1.0,
+        "percentile_5y": 87.1
+      }
+    }
+  },
+  "correlations": {
+    "threshold": 0.35,
+    "alert_count": 1,
+    "alerts": [
+      {
+        "pair": "NIFTY50 vs SP500",
+        "corr_30d": -0.52,
+        "corr_252d": -0.01,
+        "shift": -0.51
+      }
+    ],
+    "top_3_shifts": [
+      {
+        "pair": "NIFTY50 vs SP500",
+        "corr_30d": -0.52,
+        "corr_252d": -0.01,
+        "shift": -0.51
+      },
+      {
+        "pair": "NIFTY50 vs GOLD",
+        "corr_30d": -0.14,
+        "corr_252d": 0.18,
+        "shift": -0.32
+      },
+      {
+        "pair": "GOLD vs BRENT_CRUDE",
+        "corr_30d": -0.52,
+        "corr_252d": -0.21,
+        "shift": -0.31
+      }
+    ]
+  }
+}
