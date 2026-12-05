@@ -1,20 +1,17 @@
-### 1. Executive Takeaway
-
-Global market risk posture is defined by acute cross-asset fragility, with the Nifty 50 locked deep inside an HMM Stress Regime (98.9% probability) alongside US and Indian implied volatilities holding above their 90th and 80th five-year percentiles, respectively. A bull-flattening US yield curve led by parallel level compression (-10.8 bps), juxtaposed against US High Yield OAS hovering at its 96.5th percentile, points to macroeconomic defensive positioning rather than benign easing. Crucially, a violent correlation breakdown between the S&P 500 and Nifty 50 (-0.51 shift to -0.52) invalidates standard multi-asset diversification assumptions, exposing global equity books to unexpected basis risk.
-
----
-
-### 2. Chart-by-Chart Signal Breakdown
-
-* **Nifty 50 Regime Timeline:** The 3-state HMM indicates persistent tail risk with a 98.9% probability of remaining in the Stress Regime (and a 92.1% next-day persistence expectation), signaling that recent index velocity masks severe underlying regime instability.
-* **Volatility Snapshot:** Both US VIX (23.81; 91.6th percentile) and India VIX (16.55; 81.8th percentile) remain structurally elevated, while negative 20-day realized vs. 5-day GARCH spreads (-6.16% for S&P 500, -2.26% for Nifty) confirm that realized volatility is cooling faster than options pricing dictates.
-* **US Yield Curve & PCA:** A downward curve shift led by the back end (10Y/30Y down 7 bps) was 88.8% driven by PC1 Level (-10.8 bps), while tight-to-historical credit spreads (HY OAS at 3.77%, IG OAS at 0.99%, both in top-decile percentiles) heighten vulnerability to sudden duration-spread decompression shocks.
-* **Cross-Asset Correlation Breakdown:** A severe correlation alert triggered between the Nifty 50 and S&P 500, swinging from a neutral 1-year baseline (-0.01) to an inverted 30-day print (-0.52), disrupting conventional global risk-beta hedging.
+### Executive Takeaway
+Global macro risk remains heavily skewed to the downside, underscored by the Nifty 50 locking into a categorical Stress Regime (100.0% probability) alongside elevated US implied volatility (87.2th percentile). Fixed income absorbed a severe front-end bear flattening driven by a +29.5 bps Level shift, tightening financial conditions while credit spreads remain historically tight. Concurrently, severe cross-asset correlation breakdowns—most notably between US and Indian equities—signal that standard diversification and hedging assumptions are actively failing.
 
 ---
 
-### 3. Next Week's Risk Watchlist
+### Chart-by-Chart Signal Breakdown
+* **Chart 1 (Nifty 50 HMM Regime Timeline):** The index is locked in Regime 2 (Stress Regime) with 100.0% current state probability and a 92.4% next-day persistence probability, confirming that recent upward price action is a fragile bear-market bounce rather than a structural risk-on recovery.
+* **Chart 2 (Volatility Dynamics):** US VIX (21.67; 87.2th percentile) and India VIX (15.06; 68.4th percentile) reflect asymmetric macro caution; while negative vol spreads (GARCH 5D below realized 20D by -8.22% for S&P 500 and -1.84% for Nifty) point to volatility mean-reversion, absolute hedging costs remain elevated.
+* **Chart 3 (US Yield Curve & PCA):** A front-end-led selloff (+17.0 bps on 2Y, +18.0 bps on 5Y) drove a bear flattening (Slope: -4.0 bps), with PC1 (Level) driving 88.7% of total curve variance (+29.5 bps factor move); this sharp liquidity withdrawal contrasts sharply with tight US HY OAS (3.48%, 90.3rd percentile), signaling credit complacency.
+* **Chart 4 (Cross-Asset Correlation Breakdown):** Three critical pairs breached the $\pm0.35$ dislocation threshold, highlighted by a collapse in Nifty 50 vs. S&P 500 rolling correlation to -0.49 (a -0.49 shift vs. 252D), alongside regime flips in USD/INR (+0.38 shift to +0.17) and Gold (-0.36 shift to -0.19), neutralizing standard macro hedges.
 
-1. **Nifty HMM De-escalation:** Watch for the next-day probability to transition into *Elevated Caution* (currently 0.9%) or *Stress* dropping below 80% before adjusting gross equity exposure.
-2. **Credit Spread Breakout:** Monitor US HY OAS at 3.77%; any breach above 4.00% will confirm credit contagion and broad-based market deleveraging.
-3. **Cross-Border Equity Beta Re-convergence:** Track the 30-day Nifty/S&P correlation for mean reversion toward zero to re-establish reliable international portfolio hedges.
+---
+
+### Next Week's Risk Watchlist
+1. **Nifty HMM Stress Persistence:** Monitor whether the next-day transition probability out of Stress Regime drops below 80.0%, indicating genuine volatility dampening.
+2. **Rates Spillover to Credit:** Track whether the front-end yield surge (2Y at 4.86%, 5Y at 4.92%) triggers an overdue spread-widening shock in US HY OAS off its tight 90.3rd percentile base.
+3. **Correlation Normalization:** Watch for mean-reversion in the Nifty vs. S&P 500 correlation (-0.49); failure to revert implies continued idiosyncratic emerging-market divergence and cross-border basis risk.
