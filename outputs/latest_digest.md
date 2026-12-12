@@ -1,33 +1,29 @@
-# Weekly Macro Risk Pulse — 2026-12-04
+# Weekly Macro Risk Pulse — 2026-12-11
 
 ## AI Market Risk Synthesis
 
 ### Executive Takeaway
-Global macro risk remains heavily skewed to the downside, underscored by the Nifty 50 locking into a categorical Stress Regime (100.0% probability) alongside elevated US implied volatility (87.2th percentile). Fixed income absorbed a severe front-end bear flattening driven by a +29.5 bps Level shift, tightening financial conditions while credit spreads remain historically tight. Concurrently, severe cross-asset correlation breakdowns—most notably between US and Indian equities—signal that standard diversification and hedging assumptions are actively failing.
-
----
+Global risk posture is deteriorating rapidly under the surface as US high-yield spreads spike to the 97.3rd percentile alongside elevated US equity volatility (VIX at the 89.8th percentile). While the Nifty 50 has nominally rallied, its underlying regime dynamics indicate a 99.9% conditional probability of transitioning into the Stress Regime, exposing long positions to imminent tail risk. Compounding this fragility, historical cross-asset relationships have broken down, severely impairing traditional diversification and portfolio hedges.
 
 ### Chart-by-Chart Signal Breakdown
-* **Chart 1 (Nifty 50 HMM Regime Timeline):** The index is locked in Regime 2 (Stress Regime) with 100.0% current state probability and a 92.4% next-day persistence probability, confirming that recent upward price action is a fragile bear-market bounce rather than a structural risk-on recovery.
-* **Chart 2 (Volatility Dynamics):** US VIX (21.67; 87.2th percentile) and India VIX (15.06; 68.4th percentile) reflect asymmetric macro caution; while negative vol spreads (GARCH 5D below realized 20D by -8.22% for S&P 500 and -1.84% for Nifty) point to volatility mean-reversion, absolute hedging costs remain elevated.
-* **Chart 3 (US Yield Curve & PCA):** A front-end-led selloff (+17.0 bps on 2Y, +18.0 bps on 5Y) drove a bear flattening (Slope: -4.0 bps), with PC1 (Level) driving 88.7% of total curve variance (+29.5 bps factor move); this sharp liquidity withdrawal contrasts sharply with tight US HY OAS (3.48%, 90.3rd percentile), signaling credit complacency.
-* **Chart 4 (Cross-Asset Correlation Breakdown):** Three critical pairs breached the $\pm0.35$ dislocation threshold, highlighted by a collapse in Nifty 50 vs. S&P 500 rolling correlation to -0.49 (a -0.49 shift vs. 252D), alongside regime flips in USD/INR (+0.38 shift to +0.17) and Gold (-0.36 shift to -0.19), neutralizing standard macro hedges.
-
----
+* **Chart 1 (Nifty 50 Regime Timeline):** Although currently mapped to *Elevated Caution* (59.4% probability), the model flags an alarming 99.9% probability of shifting into the *Stress Regime* (35.2% state mass) on the next trading day, indicating severe structural fragility beneath the surface rally.
+* **Chart 2 (Volatility Snapshot):** GARCH(1,1) 5-day forecasts (Nifty: 12.87%; S&P 500: 20.67%) remain deeply inverted below 20-day realized volatility (15.91% and 27.85%), while US VIX (23.25, 89.8th percentile) signals elevated global macro anxiety that India VIX (14.85, 66.6th percentile) has yet to fully price in.
+* **Chart 3 (US Yield Curve & PCA):** A downward curve shift led by the Level factor (-11.4 bps; 88.8% variance explained) and Slope flattening (-5.3 bps; 10Y fell -8 bps vs. 2Y down -1 bp) coincided with severe credit deterioration, as US HY OAS widened +21 bps to 3.76% (97.3rd percentile).
+* **Chart 4 (Correlation Breakdown):** Two pairs breached the ±0.35 shift alert: Nifty vs. S&P 500 decoupled into negative territory (30D correlation of -0.39 vs. 0.00 252D; -0.39 shift), and Nifty vs. USD/INR flipped positive (from -0.20 to +0.20; +0.40 shift), nullifying standard FX-equity diversification benefits.
 
 ### Next Week's Risk Watchlist
-1. **Nifty HMM Stress Persistence:** Monitor whether the next-day transition probability out of Stress Regime drops below 80.0%, indicating genuine volatility dampening.
-2. **Rates Spillover to Credit:** Track whether the front-end yield surge (2Y at 4.86%, 5Y at 4.92%) triggers an overdue spread-widening shock in US HY OAS off its tight 90.3rd percentile base.
-3. **Correlation Normalization:** Watch for mean-reversion in the Nifty vs. S&P 500 correlation (-0.49); failure to revert implies continued idiosyncratic emerging-market divergence and cross-border basis risk.
+1. **HMM Transition to Stress:** Monitor for index confirmation of the 99.9% probability flip into the *Stress Regime*, accompanied by an India VIX spike toward its 80th percentile.
+2. **High-Yield Spread Contagion:** Track whether US HY OAS pushes past 4.00% after this week's +21 bps widening, signaling forced liquidations and credit-driven equity de-risking.
+3. **FX-Equity Correlation Persistence:** Gauge if the positive Nifty/USD_INR correlation (+0.20) persists, requiring re-estimation of beta and unhedged INR cross-asset exposure limits.
 
 ---
 
-## 1. Market Regime Meter: RED — Stress Regime
+## 1. Market Regime Meter: AMBER — Elevated Caution
 
-Our 3-state Gaussian Hidden Markov Model (trained on Nifty 50 5-day returns and 10-day realized volatility) currently places Indian equities in **Stress Regime**.
+Our 3-state Gaussian Hidden Markov Model (trained on Nifty 50 5-day returns and 10-day realized volatility) currently places Indian equities in **Elevated Caution**.
 
-* **State Probabilities:** Low-Vol Risk-On: `0.0%` | Elevated Caution: `0.0%` | Stress: `100.0%`
-* **Next-Day Stress Transition Probability:** `92.4%`
+* **State Probabilities:** Low-Vol Risk-On: `5.4%` | Elevated Caution: `59.4%` | Stress: `35.2%`
+* **Next-Day Stress Transition Probability:** `99.9%`
 
 ![Nifty 50 Regime Timeline](charts/01_regime_timeline.png)
 
@@ -37,10 +33,10 @@ Our 3-state Gaussian Hidden Markov Model (trained on Nifty 50 5-day returns and 
 
 | Metric | Latest / Forecast | Baseline / 5Y Context | Spread / Signal |
 | :--- | :---: | :---: | :---: |
-| **Nifty 50 GARCH(1,1) 5D Vol** | 13.64% | 15.47% (20D Realized) | -1.84% |
-| **S&P 500 GARCH(1,1) 5D Vol** | 19.55% | 27.76% (20D Realized) | -8.22% |
-| **India VIX** | 15.06 | 68.4th 5Y Percentile | — |
-| **US VIX** | 21.67 | 87.2th 5Y Percentile | — |
+| **Nifty 50 GARCH(1,1) 5D Vol** | 12.87% | 15.91% (20D Realized) | -3.04% |
+| **S&P 500 GARCH(1,1) 5D Vol** | 20.67% | 27.85% (20D Realized) | -7.18% |
+| **India VIX** | 14.85 | 66.6th 5Y Percentile | — |
+| **US VIX** | 23.25 | 89.8th 5Y Percentile | — |
 
 ![Volatility Snapshot](charts/02_volatility_snapshot.png)
 
@@ -48,12 +44,12 @@ Our 3-state Gaussian Hidden Markov Model (trained on Nifty 50 5-day returns and 
 
 ## 3. Rates & Credit Stress
 
-Decomposing this week's US Treasury yield curve moves via Principal Component Analysis shows **Level** (`+29.5 bps`) was the primary driver.
+Decomposing this week's US Treasury yield curve moves via Principal Component Analysis shows **Level** (`-11.4 bps`) was the primary driver.
 
-* **Weekly Yield Moves (bps):** 2Y `+17.0` | 5Y `+18.0` | 10Y `+14.0` | 30Y `+9.0`
-* **PCA Decomposition (bps):** Level `+29.5` | Slope `-4.0` | Curvature `+1.5`
-* **US High-Yield Credit Spread (HY OAS):** `3.48%` (-20.0 bps WoW | `90.3th` 5Y percentile)
-* **US Investment-Grade Spread (IG OAS):** `0.93%` (-4.0 bps WoW | `74.9th` 5Y percentile)
+* **Weekly Yield Moves (bps):** 2Y `-1.0` | 5Y `-7.0` | 10Y `-8.0` | 30Y `-7.0`
+* **PCA Decomposition (bps):** Level `-11.4` | Slope `-5.3` | Curvature `-2.4`
+* **US High-Yield Credit Spread (HY OAS):** `3.76%` (+21.0 bps WoW | `97.3th` 5Y percentile)
+* **US Investment-Grade Spread (IG OAS):** `0.97%` (+3.0 bps WoW | `84.9th` 5Y percentile)
 
 ![US Yield Curve & PCA](charts/03_yield_curve_pca.png)
 
@@ -63,9 +59,8 @@ Decomposing this week's US Treasury yield curve moves via Principal Component An
 
 Tracking 30-day rolling correlations against their 1-year (252-day) baseline across Nifty 50, S&P 500, Gold, USD/INR, and Brent Crude:
 
-- **NIFTY50 vs SP500:** 30D corr `-0.49` vs 252D `-0.01` (**-0.49 shift**)
-- **NIFTY50 vs USD_INR:** 30D corr `+0.17` vs 252D `-0.22` (**+0.38 shift**)
-- **NIFTY50 vs GOLD:** 30D corr `-0.19` vs 252D `+0.17` (**-0.36 shift**)
+- **NIFTY50 vs USD_INR:** 30D corr `+0.20` vs 252D `-0.20` (**+0.40 shift**)
+- **NIFTY50 vs SP500:** 30D corr `-0.39` vs 252D `+0.00` (**-0.39 shift**)
 
 ![Correlation Breakdown Heatmap](charts/04_correlation_heatmap.png)
 
