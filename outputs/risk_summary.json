@@ -1,23 +1,23 @@
 {
-  "as_of_date": "2026-12-11",
+  "as_of_date": "2026-12-18",
   "volatility": {
     "NIFTY50": {
-      "garch_5d_forecast_vol_pct": 12.87,
-      "realized_20d_vol_pct": 15.91,
-      "vol_spread_pct": -3.04
+      "garch_5d_forecast_vol_pct": 11.79,
+      "realized_20d_vol_pct": 15.0,
+      "vol_spread_pct": -3.21
     },
     "SP500": {
-      "garch_5d_forecast_vol_pct": 20.67,
-      "realized_20d_vol_pct": 27.85,
-      "vol_spread_pct": -7.18
+      "garch_5d_forecast_vol_pct": 23.53,
+      "realized_20d_vol_pct": 26.36,
+      "vol_spread_pct": -2.83
     },
     "INDIA_VIX": {
-      "latest": 14.85,
-      "percentile_5y": 66.6
+      "latest": 14.16,
+      "percentile_5y": 55.4
     },
     "US_VIX": {
-      "latest": 23.25,
-      "percentile_5y": 89.8
+      "latest": 17.39,
+      "percentile_5y": 60.4
     }
   },
   "regime": {
@@ -25,77 +25,83 @@
     "current_regime": "Elevated Caution",
     "regime_id": 1,
     "state_probabilities_pct": {
-      "Elevated Caution": 59.4,
-      "Stress Regime": 35.2,
-      "Low-Vol Risk-On": 5.4
+      "Low-Vol Risk-On": 37.7,
+      "Elevated Caution": 62.1,
+      "Stress Regime": 0.2
     },
-    "next_day_prob_to_stress_pct": 99.9
+    "next_day_prob_to_stress_pct": 5.1
   },
   "rates_and_credit": {
     "variance_explained_pct": {
       "Level_PC1": 88.8,
-      "Slope_PC2": 9.8,
+      "Slope_PC2": 9.7,
       "Curvature_PC3": 1.2
     },
     "weekly_yield_move_bps": {
-      "US_2Y": -1.0,
-      "US_5Y": -7.0,
-      "US_10Y": -8.0,
-      "US_30Y": -7.0
+      "US_2Y": 7.0,
+      "US_5Y": 9.0,
+      "US_10Y": 11.0,
+      "US_30Y": 12.0
     },
     "weekly_pca_drivers_bps": {
-      "Level": -11.4,
-      "Slope": -5.3,
-      "Curvature": -2.4
+      "Level": 19.2,
+      "Slope": 5.1,
+      "Curvature": -1.3
     },
     "credit_spreads": {
       "US_HY_OAS": {
-        "latest_pct": 3.76,
-        "weekly_change_bps": 21.0,
-        "percentile_5y": 97.3
+        "latest_pct": 3.71,
+        "weekly_change_bps": -9.0,
+        "percentile_5y": 95.9
       },
       "US_IG_OAS": {
-        "latest_pct": 0.97,
-        "weekly_change_bps": 3.0,
-        "percentile_5y": 84.9
+        "latest_pct": 0.99,
+        "weekly_change_bps": 0.0,
+        "percentile_5y": 88.5
       }
     }
   },
   "correlations": {
     "threshold": 0.35,
-    "alert_count": 2,
+    "alert_count": 3,
     "alerts": [
       {
         "pair": "NIFTY50 vs USD_INR",
-        "corr_30d": 0.2,
+        "corr_30d": 0.32,
         "corr_252d": -0.2,
-        "shift": 0.4
+        "shift": 0.52
+      },
+      {
+        "pair": "NIFTY50 vs GOLD",
+        "corr_30d": -0.25,
+        "corr_252d": 0.18,
+        "shift": -0.42
       },
       {
         "pair": "NIFTY50 vs SP500",
-        "corr_30d": -0.39,
-        "corr_252d": 0.0,
-        "shift": -0.39
+        "corr_30d": -0.36,
+        "corr_252d": -0.0,
+        "shift": -0.36
       }
     ],
     "top_3_shifts": [
       {
         "pair": "NIFTY50 vs USD_INR",
-        "corr_30d": 0.2,
+        "corr_30d": 0.32,
         "corr_252d": -0.2,
-        "shift": 0.4
-      },
-      {
-        "pair": "NIFTY50 vs SP500",
-        "corr_30d": -0.39,
-        "corr_252d": 0.0,
-        "shift": -0.39
+        "shift": 0.52
       },
       {
         "pair": "NIFTY50 vs GOLD",
-        "corr_30d": -0.16,
-        "corr_252d": 0.17,
-        "shift": -0.33
+        "corr_30d": -0.25,
+        "corr_252d": 0.18,
+        "shift": -0.42
+      },
+      {
+        "pair": "NIFTY50 vs SP500",
+        "corr_30d": -0.36,
+        "corr_252d": -0.0,
+        "shift": -0.36
       }
     ]
   }

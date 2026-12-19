@@ -1,13 +1,13 @@
-### Executive Takeaway
-Global risk posture is deteriorating rapidly under the surface as US high-yield spreads spike to the 97.3rd percentile alongside elevated US equity volatility (VIX at the 89.8th percentile). While the Nifty 50 has nominally rallied, its underlying regime dynamics indicate a 99.9% conditional probability of transitioning into the Stress Regime, exposing long positions to imminent tail risk. Compounding this fragility, historical cross-asset relationships have broken down, severely impairing traditional diversification and portfolio hedges.
+### 1. Executive Takeaway
+Emerging and developed markets exhibit diverging risk dynamics, with the Nifty 50 anchored in an "Elevated Caution" regime while US fixed income absorbs an aggressive bear-steepening shock driven by level factor shifts (+19.2 bps). Although forward-looking equity volatility forecasts are cooling below trailing realized levels across both regions, credit markets remain tightly stretched, with US High Yield OAS compressed at the 95.9th percentile. Concurrently, severe cross-asset correlation dislocations—highlighted by a sharp inversion between the Nifty and S&P 500 alongside a spike in equity-FX co-movement—materially impair standard multi-asset portfolio diversification.
 
-### Chart-by-Chart Signal Breakdown
-* **Chart 1 (Nifty 50 Regime Timeline):** Although currently mapped to *Elevated Caution* (59.4% probability), the model flags an alarming 99.9% probability of shifting into the *Stress Regime* (35.2% state mass) on the next trading day, indicating severe structural fragility beneath the surface rally.
-* **Chart 2 (Volatility Snapshot):** GARCH(1,1) 5-day forecasts (Nifty: 12.87%; S&P 500: 20.67%) remain deeply inverted below 20-day realized volatility (15.91% and 27.85%), while US VIX (23.25, 89.8th percentile) signals elevated global macro anxiety that India VIX (14.85, 66.6th percentile) has yet to fully price in.
-* **Chart 3 (US Yield Curve & PCA):** A downward curve shift led by the Level factor (-11.4 bps; 88.8% variance explained) and Slope flattening (-5.3 bps; 10Y fell -8 bps vs. 2Y down -1 bp) coincided with severe credit deterioration, as US HY OAS widened +21 bps to 3.76% (97.3rd percentile).
-* **Chart 4 (Correlation Breakdown):** Two pairs breached the ±0.35 shift alert: Nifty vs. S&P 500 decoupled into negative territory (30D correlation of -0.39 vs. 0.00 252D; -0.39 shift), and Nifty vs. USD/INR flipped positive (from -0.20 to +0.20; +0.40 shift), nullifying standard FX-equity diversification benefits.
+### 2. Chart-by-Chart Signal Breakdown
+* **Chart 1 (Nifty 50 HMM Regime):** The index resides in "Elevated Caution" (62.1% probability vs. 37.7% Risk-On), reflecting post-rebound vulnerability with an active 5.1% next-day conditional probability of transitioning into the Stress regime.
+* **Chart 2 (Volatility Snapshot):** GARCH(1,1) 5-day forecasts indicate volatility compression relative to 20-day realized baselines for both Nifty (-3.21% spread) and the S&P 500 (-2.83% spread), while implied vol prints sit in median bands (India VIX at 55.4th percentile; US VIX at 60.4th percentile).
+* **Chart 3 (US Yield Curve & PCA):** Rates exhibited a pronounced bear steepening led by the long end (30Y up +12.0 bps to 5.38%), with PCA attributing the move almost entirely to the Level factor (+19.2 bps, 88.8% variance explained) and Slope (+5.1 bps), tightening macro liquidity.
+* **Chart 4 (Cross-Asset Correlation Breakdown):** Significant diversification breakdowns breached the 0.35 threshold: Nifty vs. USD/INR flipped positive (shift of +0.52 to 0.32), Nifty vs. Gold rotated negative (-0.42 shift to -0.25), and Nifty vs. S&P 500 decoupled completely (-0.36 shift to -0.36).
 
-### Next Week's Risk Watchlist
-1. **HMM Transition to Stress:** Monitor for index confirmation of the 99.9% probability flip into the *Stress Regime*, accompanied by an India VIX spike toward its 80th percentile.
-2. **High-Yield Spread Contagion:** Track whether US HY OAS pushes past 4.00% after this week's +21 bps widening, signaling forced liquidations and credit-driven equity de-risking.
-3. **FX-Equity Correlation Persistence:** Gauge if the positive Nifty/USD_INR correlation (+0.20) persists, requiring re-estimation of beta and unhedged INR cross-asset exposure limits.
+### 3. Next Week's Risk Watchlist
+1. **HMM Transition to Stress:** Monitor if Nifty's daily transition probability into "Stress Regime" breaches 10% (from 5.1%), signalling systemic domestic de-risking.
+2. **US 30Y Treasury Yield Threshold:** Track whether the US 30Y breaks above 5.40%, which would accelerate duration-driven multiple compression in equity books.
+3. **Persistent FX-Equity Correlation:** Watch for sustained positive correlation (>0.30) between Nifty and USD/INR; continuation impairs unhedged foreign portfolio performance during equity drawdowns.
